@@ -1,0 +1,12 @@
+stack=[]
+stack.append('a')
+stack.append('b')
+stack.append('c')
+print("Initial stack")
+print(stack)
+print("Deleted frome stack elements")
+print(stack.pop(0))
+print(stack.pop(0))
+print("After removing stack elements is")
+print(stack)
+
